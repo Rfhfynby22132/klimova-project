@@ -1,0 +1,135 @@
+
+
+.body_home{
+    background-color: #000000;
+    background-image: 
+        radial-gradient(circle at 0% 0%, #e10600 0%, transparent 40%),
+        radial-gradient(circle at 100% 100%, #e10600 0%, transparent 40%);
+    min-height: 100vh;
+    background-attachment: fixed; 
+}
+
+
+.oglav{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+h1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f2f2f5;    
+    padding: 10px;
+    letter-spacing: 10px;
+
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+
+    font-size: 4.5rem;
+}
+
+
+
+
+.subtitle{
+    color: #e10600;
+    font-size: 1rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.tagline {
+    color: #f2f2f5;
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+
+.cards{
+    width: 560px;
+    height: auto;
+    background-color: #1c1c1e65;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    left: auto;
+    top: 10px;
+    text-align: center;
+    border-radius: 8px; 
+    
+    float: left;
+    margin-right: 16px; /* Отступ справа, чтобы текст не прилипал к картинке */
+    margin-bottom: 16px; /* Отступ снизу */
+    
+    
+}
+
+
+.Ferrari{
+
+    width: 550px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.info_text {
+    letter-spacing: 2px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    color: #f2f2f5;
+    
+}
+
+.Ferrari_catalog{
+    display: flex;
+    flex-wrap: wrap;
+    justify-self: center;
+    gap: 40px;
+    max-width: 900px;
+    margin-top: 40px;
+}
+
+.Ferrari_cards{
+    width: 337.5px;
+    height: 450px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background-color: #1c1c1e;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+}
+
+.Ferrari_cards:hover {
+    transform: scale(1.2);
+}
+
+
+.Ferrari_logo{
+    width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+.Formula1_logo{
+    width: 500px;
+    height: auto;
+    object-fit: contain;
+}

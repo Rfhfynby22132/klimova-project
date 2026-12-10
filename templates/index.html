@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Ferrari</title>
+    <style>
+        .center-text{
+            text-align: center;
+        }
+    </style>
+    
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+</head>
+<body class="body_home">
+    <button id="Buttonhome" class="buttons_home">Домой</button>
+    <button id="Buttoninfa" class="buttons_infa">Информация</button>
+
+    <script>
+        document.getElementById('Buttonhome').onclick = function()
+        {
+            window.location.href = "{{url_for('hello_world')}}";
+        }
+    </script>
+
+    <script>
+        document.getElementById('Buttoninfa').onclick = function()
+        {
+            window.location.href = "{{url_for('hello_world')}}";
+        }
+    </script>
+
+    <div class="oglav">
+        <div class="home_oglac">
+            <h1>FERRARI</h1>
+            <div class="subtitle">Scuderia Ferrari · Since 1947</div>
+            <p class="tagline">История легенды, рождённой в Модене — от гоночных болидов до символа роскоши и скорости.</p>
+        </div>
+    </div>
+    
+    <div class="white-bg">
+        <div class="cards">
+            <img src="{{ url_for('static', filename='images/Ferrari_ofice.png')}}" class="Ferrari">
+        </div>
+
+        <p class="info_text">
+                За пределами гоночной трассы автомобили Ferrari представляют собой вершину инженерного искусства и дизайна. 
+                Каждая модель, будь то среднемоторный суперкар или переднемоторный гранд-турер, создается с использованием самых передовых технологий и материалов. 
+                Карбон, алюминий, титан — все это используется для достижения идеального баланса между мощью и легкостью. 
+                Аэродинамика кузова выверяется до миллиметра в аэродинамических трубах, чтобы обеспечить максимальную прижимную силу.
+            </p>
+        <p class="info_text">
+                История Ferrari — это не просто хроника автомобилестроения, это сага о страсти, скорости и непреклонной воле к победе. 
+                Основанная Энцо Феррари в 1947 году в маленьком городке Маранелло, компания изначально создавалась как гоночная команда. 
+                Первый автомобиль, 125 S, сошел с конвейера с двигателем V12 объемом 1.5 литра. 
+                С тех пор символ гарцующего жеребца стал олицетворением высших достижений в автоспорте и символом несокрушимой роскоши для избранных.
+            </p>
+
+
+    </div>
+    
+
+    <div class="Ferrari_catalog">
+            <div class="Ferrari_cards">
+                <img src="{{ url_for('static', filename='images/Ferrari_F90.jpg')}}" class="Ferrari_logo">
+            </div>
+            <div class="Ferrari_cards">
+                <img src="{{ url_for('static', filename='images/Formula_1.png')}}" class="Formula1_logo">
+            </div>
+    </div>
+
+
+
+
+</body>
+</html>
