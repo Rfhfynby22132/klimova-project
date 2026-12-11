@@ -13,32 +13,31 @@
     
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
-
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
 
         <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
 
 </head>
 <body class="body_home">
-    <button id="Buttonhome" class="buttons_home">Домой</button>
-    <button id="Buttoninfa" class="buttons_infa">Информация</button>
+    <div class="nav-buttons">
+         <button id="Buttonhome" class="buttons_home">Домой</button>
+        <button id="Buttoninfa" class="buttons_infa">Информация</button>
 
-    <script>
-        document.getElementById('Buttonhome').onclick = function()
-        {
-            window.location.href = "{{url_for('hello_world')}}";
-        }
-    </script>
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('hello_world')}}";
+            }
+        </script>
 
-    <script>
-        document.getElementById('Buttoninfa').onclick = function()
-        {
-            window.location.href = "{{url_for('hello_world')}}";
-        }
-    </script>
+        <script>
+            document.getElementById('Buttoninfa').onclick = function()
+            {
+                document.getElementById('info_sector').scrollIntoView({ behavior: 'smooth'})
+            }
+        </script>
+    </div>
+   
 
     <div class="oglav">
         <div class="home_oglac">
@@ -48,7 +47,7 @@
         </div>
     </div>
     
-    <div class="white-bg">
+    <div class="content-row" id="info_sector">
         <div class="cards">
             <img src="{{ url_for('static', filename='images/Ferrari_ofice.png')}}" class="Ferrari">
         </div>
@@ -65,6 +64,13 @@
                 Первый автомобиль, 125 S, сошел с конвейера с двигателем V12 объемом 1.5 литра. 
                 С тех пор символ гарцующего жеребца стал олицетворением высших достижений в автоспорте и символом несокрушимой роскоши для избранных.
             </p>
+    
+        <p class="info_text">
+            Формула-1 стала главной ареной для демонстрации инженерного гения Ferrari. 
+            Scuderia Ferrari — единственная команда, которая участвовала во всех чемпионатах мира с самого их основания в 1950 году. 
+            Легендарные пилоты, такие как Хуан Мануэль Фанхио, Ники Лауда, Михаэль Шумахер и Кими Райкконен, приносили команде титулы, вписывая свои имена в историю. 
+            Красный цвет болидов, известный как Rosso Corsa, стал неотъемлемой частью спортивной идентичности бренда.
+        </p>
 
 
     </div>
@@ -72,10 +78,15 @@
 
     <div class="Ferrari_catalog">
             <div class="Ferrari_cards">
-                <img src="{{ url_for('static', filename='images/Ferrari_F90.jpg')}}" class="Ferrari_logo">
+                <a href="{{url_for('catalog_Ferrari')}}">
+                    <img src="{{ url_for('static', filename='images/Ferrari_F90.jpg')}}" class="Ferrari_logo">
+                </a>
+                
             </div>
             <div class="Ferrari_cards">
+            <a href="{{url_for('catalog_Formula1')}}">
                 <img src="{{ url_for('static', filename='images/Formula_1.png')}}" class="Formula1_logo">
+            </a>
             </div>
     </div>
 
