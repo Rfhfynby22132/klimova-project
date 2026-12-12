@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2008</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F2008</h1>
+            <div class="subtitle">The Heartbreak Season · Massa's Pain</div>
+            <p class="tagline">Последний на сегодняшний день Кубок конструкторов Ferrari. Болид, ставший свидетелем самой драматичной развязки в истории.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Борьба с потерей трекшн-контроля</h2>
+        <p>
+            В 2008 году FIA запретила использование трекшн-контроля. Инженерам пришлось полностью пересмотреть подход к настройкам двигателя и дифференциала. 
+            F2008 стала эволюцией F2007, но с более сложной электроникой и улучшенной аэродинамикой, чтобы компенсировать потерю электронных помощников.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            2.4-литровый V8 (Тип 056) был доработан для лучшей работы без трекшн-контроля. 
+            Пилоты должны были сами контролировать пробуксовку, что делало вождение более сложным, но и более зрелищным. 
+            Машина также получила систему рекуперации кинетической энергии (KERS), которая давала кратковременный прирост мощности.
+        </p>
+        <p>
+            Несмотря на некоторые проблемы с надежностью, F2008 была очень быстра и позволяла Фелипе Массе бороться за победы в большинстве гонок.
+        </p>
+
+        <h2>Запоминающийся момент: 40 секунд надежды</h2>
+        <p>
+            Финал сезона 2008 года в Бразилии — это, пожалуй, самый драматичный момент в истории Формулы-1. 
+            Фелипе Масса выиграл гонку и уже праздновал чемпионство, но на последнем повороте последнего круга Льюис Хэмилтон обогнал Тимо Глока и вырвал титул. 
+            Ferrari выиграла Кубок конструкторов, но упустила личный зачет в считанные секунды.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F2008.png')}}" class="img-right" alt="Ferrari F2008">
+        <p>
+            F2008 стала последним болидом Ferrari, принесшим команде Кубок конструкторов вплоть до наших дней. 
+            Она symbolizes эпоху, когда Ferrari была на пике формы, но столкнулась с невероятно сильным соперником в лице McLaren и Льюиса Хэмилтона.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_14') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_16') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

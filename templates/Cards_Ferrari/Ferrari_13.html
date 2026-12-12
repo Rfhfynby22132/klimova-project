@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 812 Competizione</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 812 Competizione</h1>
+            <div class="subtitle">The Ultimate V12 · Track Weapon</div>
+            <p class="tagline">Самая экстремальная версия 812 Superfast. Автомобиль, созданный для трека, но допущенный на дороги общего пользования.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Предел возможного</h2>
+        <p>
+            Инженерам Ferrari было поручено выжать максимум из платформы 812. 
+            Они переработали 75% всех деталей двигателя, установили титановые шатуны и облегченный коленвал, чтобы мотор мог раскручиваться до невероятных 9500 об/мин.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            6.5-литровый атмосферный V12 выдает 830 лошадиных сил. 
+            Это абсолютный рекорд для атмосферных двигателей, когда-либо устанавливавшихся на дорожные автомобили Ferrari. 
+            Отсечка на 9500 об/мин звучит как настоящий звук Формулы-1.
+        </p>
+        <p>
+            Автомобиль получил независимое рулевое управление задних колес и новейшую аэродинамику с огромным количеством воздуховодов. 
+            Разгон до 100 км/ч занимает всего 2.85 секунды, а максимальная скорость превышает 340 км/ч.
+        </p>
+
+        <h2>Запоминающийся момент: Снятие с производства</h2>
+        <p>
+            Презентация прошла в 2021 году. 812 Competizione и её версия с открытым верхом (Aperta) были распроданы еще до официальной премьеры. 
+            Этот автомобиль стал официальным прощанием Ferrari с великим атмосферным V12 в его чистом виде без гибридной поддержки.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 812 Competizione.png')}}" class="img-right" alt="Ferrari 812 Competizione">
+        <p>
+            Выпущено всего 999 экземпляров (плюс 599 версий Aperta). 
+            Благодаря невероятной мощности и идеальной управляемости, эта модель считается одной из лучших машин в истории Маранелло, 
+            задающей стандарты для будущих поколений суперкаров.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_12') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_14') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

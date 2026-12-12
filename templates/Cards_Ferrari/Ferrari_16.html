@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 458 Italia</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 458 Italia</h1>
+            <div class="subtitle">The Last Naturally Aspirated V8 · Game Changer</div>
+            <p class="tagline">Автомобиль, который перевернул представление о суперкарах. Последний среднемоторный V8 Ferrari без турбин и гибридов.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Замена легенде</h2>
+        <p>
+            458 Italia пришла на смену F430 в 2009 году. Название «458» означает 4.5-литровый двигатель V8. 
+            Дизайн разрабатывался в тесном сотрудничестве с аэродинамиками — каждая линия кузова была продумана для создания прижимной силы. 
+            Машина получилась настолько необычной для своего времени, что сразу стала иконой стиля.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Под капотом установлен 4.5-литровый атмосферный V8 (Тип F136 F) мощностью 570 лошадиных сил. 
+            Этот мотор поражал своей способностью раскручиваться до 9000 об/мин. Звук выхлопа 458 Italia считается одним из лучших в истории автомобилестроения.
+        </p>
+        <p>
+            Впервые на среднемоторной Ferrari была установлена 7-ступенчатая коробка передач с двойным сцеплением (DCT). 
+            Разгон до 100 км/ч занимал 3.4 секунды. Автомобиль также получил уникальную систему выпуска с тремя центральными трубами, 
+            которые меняли свой тон в зависимости от режима вождения.
+        </p>
+
+        <h2>Запоминающийся момент: Награды по всему миру</h2>
+        <p>
+            В 2011 году 458 Italia получила титул «Всемирный автомобиль года» (World Car of the Year) и множество других наград. 
+            Журналисты называли её «самым управляемым автомобилем на планете». 
+            Она настолько высоко подняла планку, что конкурентам потребовались годы, чтобы догнать её по уровню отклика и сбалансированности.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 458 Italia.png')}}" class="img-right" alt="Ferrari 458 Italia">
+        <p>
+            458 Italia стала поворотным моментом для Ferrari, после которого компания полностью отказалась от гидроусилителя руля в пользу электроники. 
+            Это последняя «чистая» атмосферная V8-модель в линейке среднемоторных машин. 
+            Сегодня она ценится коллекционерами как эталон чистого вождения без турбонаддува.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_15') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_17') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

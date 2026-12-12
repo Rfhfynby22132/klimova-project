@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 312T2</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 312T2</h1>
+            <div class="subtitle">The Duel of '76 · Hunt vs Lauda</div>
+            <p class="tagline">Болид, ставший свидетелем величайшего противостояния в истории автоспорта. Оружие Ники Лауды в легендарном сезоне 1976 года.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Адаптация к новым правилам</h2>
+        <p>
+            312T2 стала эволюцией успешной модели 312T. Главным изменением стало удаление высокого воздухозаборника над головой пилота, так как FIA запретила его из соображений безопасности. 
+            Инженерам пришлось перенести воздухозаборники по бокам кокпита, что немного изменило аэродинамику, но сохранило превосходную развесовку поперечной коробки передач.
+        </p>
+
+        <h2>Сердце зверя: Двигатель Flat-12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine Flat-12">
+        <p>
+            Силовая установка осталась прежней: надежный и мощный 3.0-литровый оппозитный V12. 
+            Мощность слегка снизилась из-за новых ограничений на воздухозаборники (до около 500 л.с.), но отличное шасси компенсировало это с лихвой.
+        </p>
+        <p>
+            Машина получила улучшенную подвеску и более широкие задние шины для лучшего сцепления с трассой, что сделало её еще более стабильной.
+        </p>
+
+        <h2>Запоминающийся момент: Огненный Нюрбургринг</h2>
+        <p>
+            Сезон 1976 года вошел в историю как битва между Ники Лаудой на Ferrari и Джеймсом Хантом на McLaren. 
+            Вторая гонка 312T2 запомнилась страшной аварией: на Гран-при Германии Лауда попал в жуткую аварию, получив тяжелые ожоги. 
+            Все считали, что он больше не сядет за руль, но спустя всего 42 дня Лауда вернулся на трассу на своем Ferrari. 
+            Этот момент стал символом невероятной силы воли и мужества.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 312T2.png')}}" class="img-right" alt="Ferrari 312T2">
+        <p>
+            Несмотря на то, что в 1976 году Лауда уступил титул Ханту в драматичной финальной гонке в Японии, 312T2 помогла Ferrari завоевать Кубок конструкторов. 
+            В 1977 году Лауда все же вернул себе чемпионский титул на этой машине, доказав, что 312T2 — один из величайших болидов своего времени.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_4') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_6') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF90</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari SF90</h1>
+            <div class="subtitle">The Speed Demon · Leclerc's First Wins</div>
+            <p class="tagline">Болид с самой мощной силовой установкой в пелотоне. Автомобиль, который принес Шарлю Леклеру его первые победы в Формуле-1.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Ставка на скорость</h2>
+        <p>
+            SF90 создавалась с упором на максимальную скорость на прямых. Инженеры Ferrari создали очень эффективную аэродинамику с низким лобовым сопротивлением. 
+            Однако это привело к потере прижимной силы в медленных поворотах, что делало машину невероятно быстрой на одних трассах (вроде Спа и Монцы) и медленной на других.
+        </p>
+
+        <h2>Сердце зверя: Гибридный V6 Turbo</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V6">
+        <p>
+            Силовая установка SF90 считалась самой мощной в истории гибридной эры (около 1020 лошадиных сил). 
+            В середине сезона разразился скандал: FIA провела расследование по поводу возможных манипуляций с датчиками расхода топлива, которые позволяли двигателю работать на повышенной мощности. 
+            После подписания секретного соглашения мощность мотора была снижена.
+        </p>
+        <p>
+            Несмотря на это, на прямых SF90 не было равных. Шарль Леклер и Себастьян Феттель боролись друг с другом с переменным успехом, что часто приводило к внутренним конфликтам.
+        </p>
+
+        <h2>Запоминающийся момент: Победа в Монце</h2>
+        <p>
+            На Гран-при Италии 2019 года Шарль Леклер одержал невероятную победу, сдерживая атаки Льюиса Хэмилтона и Вальттери Боттаса на изношенных шинах. 
+            Это была первая победа Ferrari в Монце с 2010 года. 
+            Огромная толпа тифози ворвалась на трассу после финиша, устроив невероятное празднование. Это был момент чистой магии.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari SF90.png')}}" class="img-right" alt="Ferrari SF90">
+        <p>
+            SF90 выиграла 3 гонки в сезоне 2019 года, но так и не смогла побороться за титул из-за нестабильности шасси. 
+            Тем не менее, она осталась в истории как машина, подарившая Леклеру статус топ-пилота, и как последний болид Ferrari, обладавший реальным преимуществом в мощности мотора.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_18') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_20') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

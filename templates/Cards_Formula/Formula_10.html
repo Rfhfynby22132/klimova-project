@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 412 T2</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 412 T2</h1>
+            <div class="subtitle">The Last V12 · Alesi's Birthday Miracle</div>
+            <p class="tagline">Последний болид Формулы-1 с двигателем V12. Автомобиль, подаривший Жану Алези его единственную, но легендарную победу.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Прощание с V12</h2>
+        <p>
+            412 T2 стала результатом эволюции моделей 412 T1 и T1B. 
+            Главной задачей инженеров было снижение веса и улучшение аэродинамики. 
+            В 1995 году правила требовали сместить двигатель вперед, чтобы снизить скорость в поворотах. 
+            Это был последний раз, когда в Ferrari использовали атмосферный V12, после чего перешли на V10.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            3.0-литровый двигатель V12 (Тип 044/1) выдавал около 750 лошадиных сил. 
+            Он был тяжелее и прожорливее новых V10, но обладал неповторимым звуком и плавностью работы. 
+            Болид получил электронную систему контроля тяги и полуавтоматическую коробку передач.
+        </p>
+        <p>
+            Шасси стало более жестким, а подвеска была переработана для лучшей работы с новыми шинами.
+        </p>
+
+        <h2>Запоминающийся момент: День рождения Алези</h2>
+        <p>
+            На Гран-при Канады 1995 года Жан Алези стартовал пятым. 
+            Благодаря отличной тактике и невероятной надежности машины, он смог финишировать первым. 
+            Это была единственная победа в карьере француза, и она пришлась на его 31-й день рождения. 
+            Это был невероятно эмоциональный момент для всей команды.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 412 T2.png')}}" class="img-right" alt="Ferrari 412 T2">
+        <p>
+            412 T2 навсегда останется в истории как последний V12 Ferrari в Формуле-1. 
+            С 1996 года команда перешла на V10, а позже на V8. 
+            Этот болид — символ окончания целой эпохи больших, тяжелых и невероятно звучащих моторов.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_9') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_11') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

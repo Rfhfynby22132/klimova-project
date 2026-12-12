@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Portofino</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari Portofino</h1>
+            <div class="subtitle">Open-Top Luxury · Everyday Ferrari</div>
+            <p class="tagline">Идеальный кабриолет на каждый день. Названный в честь живописной итальянской деревушки, он сочетает в себе комфорт, роскошь и мощь.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Наследник California</h2>
+        <p>
+            Portofino пришел на смену модели California T. 
+            Задача была простой, но амбициозной: сделать автомобиль более острым, красивым и практичным. 
+            Это единственная модель в линейке с жесткой складывающейся крышей, которая убирается всего за 14 секунд.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Под капотом установлен 3.9-литровый твин-турбо V8 (Тип F154 BE) мощностью 600 лошадиных сил. 
+            Позже, в версии Portofino M, мощность увеличили до 620 л.с.
+        </p>
+        <p>
+            Впервые на этой модели была применена третья генерация электронного дифференциала (E-Diff3), интегрированного с системой F1-Trac. 
+            Это позволяет автомобилю невероятно стабильно вести себя в поворотах даже с открытой крышей.
+        </p>
+
+        <h2>Запоминающийся момент: Ветреный уикенд</h2>
+        <p>
+            Главная фишка Portofino — это аэродинамика с открытым верхом. 
+            Инженеры разработали специальный дефлектор, который перенаправляет потоки воздуха над головами пассажиров. 
+            Благодаря этому на скорости 200 км/ч в салоне можно разговаривать, не повышая голоса, не рискуя испортить прическу.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari Portofino.png')}}" class="img-right" alt="Ferrari Portofino">
+        <p>
+            Portofino занимает важное место в модельном ряду. 
+            Он является «входным билетом» в мир Ferrari, идеально подходящим для ежедневных поездок, романтических путешествий вдоль побережья и наслаждения жизнью под солнцем Италии.
+        </p>
+    </div>
+</body>
+</html>

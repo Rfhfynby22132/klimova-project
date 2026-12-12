@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Monza SP2</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari Monza SP2</h1>
+            <div class="subtitle">Icona Series · The Barchetta Reborn</div>
+            <p class="tagline">Современная интерпретация гоночных баркетт 1950-х годов. Автомобиль без крыши и лобового стекла, созданный для чистого наслаждения скоростью.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Эпоха баркетт</h2>
+        <p>
+            Monza SP2 (двухместная версия) открыла серию Icona в 2018 году. 
+            Вдохновением послужили легендарные модели 166 MM, 750 Monza и 860 Monza. 
+            Это автомобили для избранных коллекционеров, которые ценят не только скорость, но и эстетику старых добрых открытых гоночных машин.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            Под длинным капотом скрывается 6.5-литровый атмосферный V12 (тот же, что и у 812 Superfast), форсированный до 810 лошадиных сил. 
+            Разгон до 100 км/ч занимает всего 2.9 секунды, а максимальная скорость превышает 300 км/ч.
+        </p>
+        <p>
+            Поскольку у машины нет крыши, инженерам пришлось серьезно поработать над шасси, чтобы сохранить жесткость кузова. 
+            Кузовные панели выполнены из углеродного волокна, а дизайн отсылает нас к классическим формам 50-х годов.
+        </p>
+
+        <h2>Запоминающийся момент: Виртуальное лобовое стекло</h2>
+        <p>
+            Главная инновация Monza SP2 — это «Виртуальное ветровое стекло» (Virtual Wind Shield). 
+            Вместо обычного стекла инженеры создали специальный аэродинамический дефлектор, встроенный в панель перед водителем. 
+            Он отклоняет поток воздуха вверх, создавая в кабине зону спокойного воздуха, позволяя ехать на огромной скорости без шлема и не задыхаясь от ветра.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari Monza SP2.png')}}" class="img-right" alt="Ferrari Monza SP2">
+        <p>
+            Выпущено всего 499 экземпляров (вместе с одноместной версией SP1). 
+            Monza SP2 стала настоящим событием в мире коллекционных автомобилей. Она доказала, что Ferrari может создавать не только гиперкары, но и ультра-роскошные объекты искусства, не подчиняющиеся обычным правилам.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_14') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_16') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

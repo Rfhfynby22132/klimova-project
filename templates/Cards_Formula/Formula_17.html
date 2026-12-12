@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2012</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F2012</h1>
+            <div class="subtitle">The Ugly Duckling · Alonso's Heroics</div>
+            <p class="tagline">Самый некрасивый болид Ferrari, но при этом один из самых боевых. Машина, на которой Алонсо творил чудеса.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Агрессивный дизайн</h2>
+        <p>
+            Регламент 2012 года требовал снижения высоты носа болида. Инженеры Ferrari пошли на радикальный шаг, создав ступенчатый нос (stepped nose), который выглядел нелепо, но помогал направлять воздух под днище. 
+            Также F2012 получила тянущую (pull-rod) переднюю подвеску, которая улучшила аэродинамику, но сделала машину очень чувствительной к настройкам.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            2.4-литровый V8 был доработан для лучшего охлаждения и надежности. 
+            В условиях жесткой конкуренции с Red Bull и McLaren, у Ferrari не было преимущества в чистой скорости, но мотор был достаточно мощным, чтобы Алонсо мог бороться в поворотах.
+        </p>
+        <p>
+            Машина страдала от недостаточной поворачиваемости на холодных шинах, но когда температура трассы росла, F2012 преображалась и становилась очень быстрой.
+        </p>
+
+        <h2>Запоминающийся момент: Победа в Валенсии</h2>
+        <p>
+            На Гран-при Европы 2012 года в Валенсии Фернандо Алонсо стартовал лишь 11-м. 
+            Но благодаря невероятному пилотажу, удачной стратегии и сходу лидера гонки Себастьяна Феттеля, Алонсо вырвал победу. 
+            После этого триумфа он возглавил чемпионат, доказав, что на F2012 можно бороться за титул, даже если машина не самая быстрая.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F2012.png')}}" class="img-right" alt="Ferrari F2012">
+        <p>
+            F2012 часто называют «гадким утенком», но именно на ней Алонсо провел, возможно, свой лучший сезон в карьере, уступив титул лишь в финальной гонке в Бразилии. 
+            Эта машина доказала, что пилот может компенсировать недостатки техники, если у него есть характер.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_16') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_18') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

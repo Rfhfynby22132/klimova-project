@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF90 Stradale</title>
+    <style>
+            .center-text{
+                text-align: center;
+            }
+    </style>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('catalog_Ferrari')}}";
+            }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari SF90 Stradale</h1>
+            <div class="subtitle">1000 HP Hybrid · The Future is Now</div>
+            <p class="tagline">Первый серийный подключаемый гибрид Ferrari. Автомобиль, который переопределил понятие «суперкар», объединив мощь V8 с тремя электромоторами.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        
+        <h2>Идея создания: Технологический флагман</h2>
+        <p>
+            SF90 Stradale (названный в честь 90-летия гоночной команды Scuderia Ferrari) стал настоящей революцией. 
+            Инженеры задались целью создать автомобиль с беспрецедентной мощностью, который при этом сможет передвигаться по городу исключительно на электричестве. 
+            Это первый серийный подключаемый гибрид (PHEV) в истории бренда.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8 + Электричество</h2>
+        
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        
+        <p>
+            Силовая установка состоит из 4.0-литрового двигателя V8 с двойным турбонаддувом (780 л.с.) и трех электромоторов (два на передней оси и один между двигателем и коробкой передач). 
+            Суммарная мощность составляет ошеломляющие 1000 лошадиных сил.
+        </p>
+        <p>
+            Благодаря гибридной системе и интеллектуальному полному приводу (eAWD), SF90 разгоняется до 100 км/ч за 2.5 секунды. 
+            При этом автомобиль может проехать до 25 км на чистом электричестве, что делает его пригодным для тихих поездок по центру города.
+        </p>
+
+        <h2>Запоминающийся момент: Управление одной рукой</h2>
+        <p>
+            В интерьере SF90 произошла настоящая революция. Вместо привычных кнопок и рычагов, 
+            практически все управление (режимы вождения, фары, дворники) сосредоточено на руле в виде сенсорных кнопок, вдохновленных болидами Формулы-1. 
+            Это позволяет водителю не отпускать руки от руля даже на высоких скоростях.
+        </p>
+
+        <h2>Наследие</h2>
+        
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari SF90 Stradale.png')}}" class="img-right" alt="Ferrari SF90 Stradale">
+        
+        <p>
+            SF90 Stradale — это мост в будущее Ferrari. Он доказывает, что гибридные технологии не убивают страсть, а делают ее еще более невероятной. 
+            Автомобиль мгновенно стал эталоном производительности в своем классе и установил новые стандарты для всей автомобильной индустрии, 
+            заставив конкурентов срочно пересматривать свои планы по переходу на гибриды.
+        </p>
+
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_5') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_7') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

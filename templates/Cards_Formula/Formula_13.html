@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2004</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F2004</h1>
+            <div class="subtitle">The Fastest V10 · Schumacher's Peak</div>
+            <p class="tagline">Пик могущества Михаэля Шумахера. Один из самых быстрых и доминирующих болидов в истории Формулы-1.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Абсолютный предел</h2>
+        <p>
+            F2004 создавалась на базе невероятно успешной F2003-GA. 
+            Главной целью было улучшить аэродинамику и снизить вес. 
+            Инженеры Ferrari создали машину с невероятно короткой колесной базой и агрессивным аэродинамическим обвесом, который генерировал огромную прижимную силу.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V10</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V10">
+        <p>
+            Двигатель V10 (Тип 053) считался самым мощным и надежным в пелотоне. 
+            Он выдавал более 865 лошадиных сил и обладал невероятной эластичностью. 
+            Именно звук этого мотора на пределе оборотов (около 19000 об/мин) многие фанаты считают лучшим звуком в истории автоспорта.
+        </p>
+        <p>
+            Коробка передач была настолько быстрой, что переключения происходили быстрее, чем моргает глаз. 
+            В сочетании с Bridgestone шинами, созданными специально для Ferrari, машина работала как единый механизм.
+        </p>
+
+        <h2>Запоминающийся момент: 13 побед за сезон</h2>
+        <p>
+            В 2004 году Михаэль Шумахер выиграл 13 гонок из 18, установив рекорд по количеству побед за один сезон. 
+            Он также завоевал рекордные 148 очков. 
+            Это был абсолютный пик карьеры Шумахера и эпохи доминирования Ferrari.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F2004.png')}}" class="img-right" alt="Ferrari F2004">
+        <p>
+            F2004 стала последним болидом Ferrari, выигравшим чемпионат мира до 2007 года. 
+            Это эталон гоночной машины. 
+            Многие до сих пор считают её величайшим болидом в истории и используют как точку отсчета для сравнения современных автомобилей.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_12') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_14') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

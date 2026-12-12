@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F40</title>
+    <style>
+            .center-text{
+                text-align: center;
+            }
+    </style>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('catalog_Ferrari')}}";
+            }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F40</h1>
+            <div class="subtitle">L'Ultima Ferraria · The Last Enzo's Masterpiece</div>
+            <p class="tagline">Последний шедевр, созданный при жизни Энцо Феррари. Абсолютное олицетворение скорости, лишенное компромиссов и электронных помощников.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        
+        <h2>Идея создания: Подарок к юбилею</h2>
+        <p>
+            В 1987 году Ferrari отмечала 40-летие. Энцо Феррари хотел уйти красиво, создав самый быстрый и необузданный дорожный автомобиль в истории. 
+            Никакой роскоши, никакого кондиционера, никакой музыки. Только карбон, кевлар и чистая скорость. 
+            Это был прямой ответ на Porsche 959, и Энцо лично следил за каждым этапом разработки.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        
+        <p>
+            Под капотом F40 установлен 2.9-литровый двигатель V8 с двойным турбонаддувом (Tipo F120A). 
+            Он выдавал 478 лошадиных сил и был связан с 5-ступенчатой механической коробкой передач.
+        </p>
+        <p>
+            Автомобиль разгонялся до 100 км/ч всего за 3.8 секунды. Никаких усилителей руля или ABS — водитель был полностью предоставлен сам себе. 
+            Кузов был полностью выполнен из композитных материалов, что делало машину невероятно легкой и жесткой.
+        </p>
+
+        <h2>Запоминающийся момент: Барьер 200 миль в час</h2>
+        <p>
+            F40 стал первым в мире серийным автомобилем, который официально преодолел отметку в 200 миль в час (322 км/ч). 
+            Это был абсолютный триумф инженерии. Владельцы описывали поездку на нем как «войну с самим собой», настолько диким и сырым был этот автомобиль.
+        </p>
+
+        <h2>Наследие</h2>
+        
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari F40.png')}}" class="img-right" alt="Ferrari F40">
+        
+        <p>
+            F40 стал последним автомобилем, который лично одобрил Энцо Феррари (он умер в 1988 году). 
+            Сегодня это один из самых узнаваемых и желанных автомобилей в мире, а его форма с огромным задним антикрылом стала иконой 80-х. 
+            Это чистый, неразбавленный адреналин на колесах.
+        </p>
+
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_1') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_3') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+    
+</body>
+</html>

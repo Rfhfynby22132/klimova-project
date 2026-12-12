@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F50</title>
+    <style>
+            .center-text{
+                text-align: center;
+            }
+    </style>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('catalog_Ferrari')}}";
+            }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F50</h1>
+            <div class="subtitle">Formula 1 for the Road · The Raw V12</div>
+            <p class="tagline">Мост между гоночным болидом и дорожным автомобилем. Автомобиль, созданный к 50-летию компании, чтобы подарить эмоции от вождения Формулы-1.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        
+        <h2>Идея создания: Формула-1 на дорогах</h2>
+        <p>
+            В 1995 году на смену дикому F40 пришел F50. Задача была амбициозной: сделать так, чтобы водитель чувствовал себя как за рулем болида Формулы-1. 
+            Инженеры отказались от турбонаддува в пользу атмосферного двигателя и сделали ставку на невероятную аэродинамику, позаимствованную у болидов того времени.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        
+        <p>
+            Под капотом F50 стоит 4.7-литровый атмосферный V12 (Тип F130), который был прямым потомком двигателя, использовавшегося в болидах F1 в 1990 году. 
+            Он выдавал 513 лошадиных сил и раскручивался до невероятных 8500 об/мин.
+        </p>
+        <p>
+            Особенность этого мотора в том, что он был жестко прикреплен к карбоновому шасси (являлся несущим элементом). 
+            Никаких сайлентблоков — вибрации от V12 передавались напрямую на кузов, создавая невероятный акустический эффект.
+        </p>
+
+        <h2>Запоминающийся момент: Снятая крыша</h2>
+        <p>
+            Уникальная особенность F50 — это съемная жесткая крыша. Однако главным запоминающимся моментом стала его презентация. 
+            В отличие от F40, который был создан для гонок, F50 создавался как более комфортный, но при этом невероятно быстрый автомобиль. 
+            Тем не менее, управлять им на пределе возможностей мог только настоящий профессионал.
+        </p>
+
+        <h2>Наследие</h2>
+        
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari F50.png')}}" class="img-right" alt="Ferrari F50">
+        
+        <p>
+            F50 часто называют «недооцененным» гиперкаром, потому что он стоял в тени легендарного F40. 
+            Однако со временем коллекционеры оценили его по достоинству: это один из последних автомобилей, где звук атмосферного V12 звучит настолько чисто и громко. 
+            Всего было выпущено 349 экземпляров, и каждый из них — настоящее произведение искусства.
+        </p>
+
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_2') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_4') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

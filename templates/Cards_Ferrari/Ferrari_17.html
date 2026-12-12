@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 599 GTO</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 599 GTO</h1>
+            <div class="subtitle">Gran Turismo Omologata · The Track Beast</div>
+            <p class="tagline">Самая быстрая дорожная Ferrari своего времени. Созданная на базе гоночного прототипа 599XX, она принесла чистый трековый адреналин на улицы.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Омологация для трека</h2>
+        <p>
+            Название GTO было использовано впервые с 1962 года. 
+            В 2010 году Ferrari решила перенести технологии из закрытого трекового проекта 599XX на дорожную версию. 
+            Автомобиль получил огромное количество деталей от гоночной машины, включая аэродинамические элементы и облегченные материалы.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            Под капотом стоит 6.0-литровый атмосферный V12 мощностью 670 лошадиных сил. 
+            Двигатель способен раскручиваться до 8400 об/мин, а коробка передач (робот с одним сцеплением) переключала передачи всего за 60 миллисекунд.
+        </p>
+        <p>
+            Благодаря карбоновым тормозным дискам и облегченным колесам, 599 GTO весит на 100 кг меньше стандартной версии 599 GTB. 
+            Разгон до 100 км/ч занимает всего 3.35 секунды.
+        </p>
+
+        <h2>Запоминающийся момент: Рекорд на Фиорано</h2>
+        <p>
+            На момент презентации 599 GTO установила абсолютный рекорд круга на заводской трассе в Фиорано (1 минута 24 секунды), 
+            побив время модели Enzo. Это был невероятный результат для автомобиля с двигателем спереди, доказавший, что компоновка Grand Tourer может быть быстрее гиперкаров.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 599 GTO.png')}}" class="img-right" alt="Ferrari 599 GTO">
+        <p>
+            Было выпущено ровно 599 экземпляров. 
+            Это один из самых диких и требовательных к водителю автомобилей Ferrari XXI века. 
+            Сегодня 599 GTO считается современной классикой, предлагая опыт вождения, который электроника еще не успела полностью «причесать».
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_16') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_18') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

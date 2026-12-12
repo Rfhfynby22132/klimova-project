@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 312T</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 312T</h1>
+            <div class="subtitle">The Transverse Revolution · Lauda's Return</div>
+            <p class="tagline">Болид, перевернувший инженерию Ф1. Благодаря поперечной коробке передач, он вернул Ferrari чемпионский титул спустя 11 лет.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Поперечная коробка</h2>
+        <p>
+            В начале 70-х годов Ferrari переживала кризис. Гениальный инженер Мауро Форгиери предложил радикальное решение: разместить коробку передач поперечно (отсюда буква «T» в названии — Transversale). 
+            Это позволило сместить двигатель вперед, улучшить развесовку и снизить неподрессоренные массы, сделав болид невероятно стабильным в поворотах.
+        </p>
+
+        <h2>Сердце зверя: Двигатель Flat-12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine Flat-12">
+        <p>
+            Под капотом стоял 3.0-литровый оппозитный 12-цилиндровый двигатель (Flat-12). 
+            Он выдавал 495 лошадиных сил при 12200 об/мин. Низкий центр тяжести этого мотора в сочетании с новой коробкой передач дал машине феноменальную управляемость.
+        </p>
+        <p>
+            Шасси было выполнено из алюминиевых панелей, а массивный воздухозаборник над головой пилота стал визитной карточкой этого поколения болидов.
+        </p>
+
+        <h2>Запоминающийся момент: Возвращение Ники Лауды</h2>
+        <p>
+            В 1974 году за руль 312T сел молодой австриец Ники Лауда. Уже в следующем, 1975 году, он принес Ferrari долгожданный титул чемпиона мира, прервав 11-летнюю засуху команды. 
+            Болид доминировал на трассах, а Лауда демонстрировал невероятную скорость и хладнокровие.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 312T.png')}}" class="img-right" alt="Ferrari 312T">
+        <p>
+            Ferrari 312T стал основой для целой серии успешных болидов (312T2, T3, T4, T5), которые выиграли в общей сложности 4 Кубка конструкторов и 3 чемпионских титула пилотов. 
+            Это один из самых успешных и инновационных проектов в истории Маранелло.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_3') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_5') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

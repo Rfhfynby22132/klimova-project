@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F12berlinetta</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F12berlinetta</h1>
+            <div class="subtitle">The V12 Masterpiece · Extreme Elegance</div>
+            <p class="tagline">Идеальный сплав мощи и элегантности. Автомобиль, который на момент выхода стал самым мощным и быстрым в истории Ferrari.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Новая эра аэродинамики</h2>
+        <p>
+            F12berlinetta пришла на смену 599 в 2012 году. 
+            Дизайн кузова был создан в сотрудничестве с ателье Pininfarina. Задача стояла сложная: сделать машину красивой, но при этом обеспечить невероятную прижимную силу. 
+            Инженеры применили технологию активных тормозных охладительных каналов, которые открываются только при необходимости.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            6.3-литровый атмосферный V12 (Тип F140 FC) выдает 740 лошадиных сил. 
+            Это первый двигатель Ferrari, в котором использовалась технология прямого впрыска топлива в сочетании с высоким давлением. 
+            Он издает невероятный, низкий и насыщенный рык.
+        </p>
+        <p>
+            Мощность передается на задние колеса через 7-ступенчатую коробку передач с двойным сцеплением. 
+            Автомобиль разгоняется до 100 км/ч за 3.1 секунды, а максимальная скорость составляет 340 км/ч. 
+            Благодаря длинной базе, машина невероятно стабильна на высоких скоростях.
+        </p>
+
+        <h2>Запоминающийся момент: Время круга в Ле-Мане</h2>
+        <p>
+            F12berlinetta стала настоящим кошмаром для трек-дней. 
+            На трассе Ла-Сарта (Ле-Ман) она показала время, которое было бы почетным даже для профессиональных гоночных болидов GT3. 
+            Автомобиль доказал, что переднемоторная компоновка может быть не менее эффективной, чем среднемоторная.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari F12berlinetta.png')}}" class="img-right" alt="Ferrari F12berlinetta">
+        <p>
+            F12berlinetta стала базой для экстремальной версии F12tdf. 
+            Она остается одним из самых любимых автомобилей среди фанатов марки за свой идеальный баланс между каждодневной практичностью (по меркам суперкаров) и абсолютной, неконтролируемой мощью на треке.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_17') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_19') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

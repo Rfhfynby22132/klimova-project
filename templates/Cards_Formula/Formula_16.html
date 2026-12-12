@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F10</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F10</h1>
+            <div class="subtitle">The Alonso Era Begins · Heartbreak in Abu Dhabi</div>
+            <p class="tagline">Первый болид Фернандо Алонсо в красном комбинезоне. Автомобиль, который боролся за титул до последнего круга последней гонки.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Новые правила, новые надежды</h2>
+        <p>
+            В 2010 году Формула-1 запретила дозаправки и изменила размер передних шин. 
+            Инженеры Ferrari создали F10 с длинной колесной базой для лучшего распределения веса. 
+            Машина получила двойной диффузор и сложную аэродинамику, чтобы компенсировать потерю прижимной силы из-за новых правил.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Под капотом стоял 2.4-литровый атмосферный V8 (Тип 056), выдававший около 750 лошадиных сил. 
+            Это был последний год эпохи V8 перед приходом турбированных V6. 
+            Двигатель F10 славился своей надежностью и отличной тягой на низких оборотах, что было критично при запрете дозаправок.
+        </p>
+        <p>
+            Также на машине дебютировала система F-Duct — аэродинамический элемент, который пилот перекрывал коленом, направляя воздух на заднее крыло и увеличивая максимальную скорость на прямых.
+        </p>
+
+        <h2>Запоминающийся момент: Ошибка в Абу-Даби</h2>
+        <p>
+            Фернандо Алонсо пришел в Ferrari в 2010 году и сразу стал лидером команды. 
+            Перед финальной гонкой в Абу-Даби он лидировал в чемпионате. 
+            Однако стратегический просчет команды (слишком ранний пит-стоп) привел к тому, что Алонсо застрял за болидом Виталия Петрова и потерял титул, уступив его Себастьяну Феттелю. 
+            Это был один из самых болезненных моментов в истории Ferrari.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F10.png')}}" class="img-right" alt="Ferrari F10">
+        <p>
+            Несмотря на упущенный титул, F10 доказала, что Ferrari снова готова бороться за победы. 
+            Она выиграла 5 гонок в сезоне и стала фундаментом для последующих успехов Алонсо. 
+            Это машина, которая подарила надежду тифози после нескольких лет неудач.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_15') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_17') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

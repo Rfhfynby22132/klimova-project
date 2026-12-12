@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 641</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 641</h1>
+            <div class="subtitle">The Beautiful One · Prost's Weapon</div>
+            <p class="tagline">Один из самых красивых болидов в истории. Автомобиль, который вступил в легендарную битву с Айртоном Сенной в 1990 году.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Дизайн от John Barnard</h2>
+        <p>
+            Британец Джон Барнард создал машину, которая радикально отличалась от предыдущих Ferrari. 
+            Узкий нос, плавные линии и низкая посадка сделали 641 (также известную как F1-90) настоящим произведением искусства. 
+            Это был первый болид Ferrari, оснащенный полуавтоматической коробкой передач с лепестками на руле.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            После запрета турбин F1 вернулась к атмосферным моторам. Под капотом 641 стоял 3.5-литровый V12 (Тип 036). 
+            Он выдавал около 680 лошадиных сил и обладал невероятным, пронзительным звуком, который до сих пор считают одним из лучших в истории.
+        </p>
+        <p>
+            Именно на этой машине дебютировала революционная коробка передач, управляемая лепестками за рулем. 
+            Это позволило пилотам переключать передачи, не убирая руки с руля, что дало огромное преимущество.
+        </p>
+
+        <h2>Запоминающийся момент: Битва в Сузуке</h2>
+        <p>
+            В 1990 году Ален Прост на Ferrari 641 сражался за титул с Айртоном Сенной на McLaren. 
+            Судьба чемпионства решалась на последнем этапе в Японии. 
+            На первом круге Сенна выбил Проста с трассы, и оба сошли. Сенна стал чемпионом, но эта битва сделала 641 легендарной.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 641.png')}}" class="img-right" alt="Ferrari 641">
+        <p>
+            Ferrari 641 часто называют «самым красивым болидом всех времен». 
+            Она не выиграла чемпионский титул, но благодаря своему дизайну и инновационной коробке передач, навсегда изменила облик Формулы-1. 
+            Это идеальный баланс эстетики и скорости.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_8') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_10') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

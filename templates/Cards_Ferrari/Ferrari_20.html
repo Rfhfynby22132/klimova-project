@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari FF</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari FF</h1>
+            <div class="subtitle">Ferrari Four · The AWD Shooting Brake</div>
+            <p class="tagline">Самый необычный автомобиль в истории Маранелло. Первая полноприводная Ferrari и первый полноприводный суперкар с двигателем V12.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Четыре места, четыре колеса</h2>
+        <p>
+            Аббревиатура FF означает «Ferrari Four» (четыре места и четыре ведущих колеса). 
+            Это была попытка создать идеальный Гранд-турер для любых погодных условий. В отличие от обычных купе, FF имеет кузов типа «шутинг-брейк» (Shooting Brake), 
+            что делает его невероятно практичным, с большим багажником и удобным доступом на задний ряд.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            Под капотом установлен 6.3-литровый атмосферный V12 мощностью 660 лошадиных сил. 
+            Впервые он работал в паре с системой полного привода 4RM (Ruote Motrici), которая передавала крутящий момент на передние колеса через отдельную коробку передач, 
+            что позволило сохранить идеальную развесовку.
+        </p>
+        <p>
+            Автомобиль разгоняется до 100 км/ч за 3.7 секунды. 
+            Благодаря полному приводу и V12, FF мог уверенно ехать по снегу и льду, что для Ferrari было настоящей революцией. 
+            Это единственный автомобиль, который сочетал в себе мощь гиперкара и комфорт семейного универсала.
+        </p>
+
+        <h2>Запоминающийся момент: Дрифт на льду</h2>
+        <p>
+            Презентация FF проходила в Швеции на замерзшем озере. Журналисты были шокированы, когда автомобиль стоимостью в сотни тысяч долларов 
+            без проблем дрифтовал по льду и снегу под управлением профессиональных пилотов. 
+            Это доказало, что полный привод Ferrari — это не просто маркетинг, а реальная технология для всесезонной езды.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari FF.png')}}" class="img-right" alt="Ferrari FF">
+        <p>
+            FF выпускалась с 2011 по 2016 год. 
+            Впоследствии она была заменена моделью GTC4Lusso. 
+            Сегодня FF ценится коллекционерами за свою уникальность: это единственная в истории Ferrari с кузовом универсал (шутинг-брейк), полным приводом и атмосферным V12. 
+            Машина, которая сломала все стереотипы о спортивных автомобилях.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_19') }}" class="nav-btn">◀ Назад</a>
+        <a href="#" class="nav-btn disabled">Следующая ▶</a>
+    </div>
+</body>
+</html>

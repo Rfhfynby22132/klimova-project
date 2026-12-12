@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaFerrari</title>
+    <style>
+            .center-text{
+                text-align: center;
+            }
+    </style>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('catalog_Ferrari')}}";
+            }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>LaFerrari</h1>
+            <div class="subtitle">The Definitive Ferrari · HY-KERS Hybrid</div>
+            <p class="tagline">Первый гибридный гиперкар из Маранелло. Технологический прорыв, объединивший мощь V12 с электрической энергией для достижения абсолютного предела.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        
+        <h2>Идея создания: Предел возможностей</h2>
+        <p>
+            Когда инженеры Ferrari решили создать преемника Enzo, они поставили перед собой цель: сделать самый быстрый и управляемый дорожный автомобиль в истории бренда. 
+            Впервые в истории компании было решено использовать гибридную систему HY-KERS, позаимствованную из Формулы-1, чтобы не только снизить выбросы, но и увеличить мощность.
+        </p>
+
+        <h2>Сердце зверя: Гибридный V12</h2>
+        
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        
+        <p>
+            В основе силовой установки лежит 6.3-литровый атмосферный V12 мощностью 800 л.с. 
+            В дополнение к нему работают два электромотора (один приводит колеса, второй — вспомогательные системы) суммарной мощностью 163 л.с. 
+            Итоговая отдача составляет невероятные 963 лошадиные силы.
+        </p>
+        <p>
+            Вся эта мощь передается через 7-ступенчатую коробку передач с двойным сцеплением. 
+            Благодаря гибридной системе, заполняющей турбояму и добавляющей крутящий момент на низких оборотах, LaFerrari разгоняется до 100 км/ч менее чем за 3 секунды.
+        </p>
+
+        <h2>Запоминающийся момент: Рекорд Нюрбургринга</h2>
+        <p>
+            В 2015 году LaFerrari установила абсолютный рекорд круга на легендарной трассе Нюрбургринг среди дорожных автомобилей, 
+            показав время 6 минут 44 секунды. Это был триумф гибридных технологий. 
+            Многие скептики говорили, что гибрид «убьет» звук и характер Ferrari, но LaFerrari доказала обратное — звук V12 остался таким же яростным.
+        </p>
+
+        <h2>Наследие</h2>
+        
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/LaFerrari.png')}}" class="img-right" alt="LaFerrari">
+        
+        <p>
+            Выпущено всего 499 экземпляров LaFerrari (плюс 210 версий Aperta с открытым верхом). 
+            Автомобиль стал символом новой эры гибридных суперкаров. 
+            Он наглядно продемонстрировал, что экологичные технологии и безумная производительность могут существовать вместе, открыв новую главу в истории автомобилестроения.
+        </p>
+
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_4') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_6') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

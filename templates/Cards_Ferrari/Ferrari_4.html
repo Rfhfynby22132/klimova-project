@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Enzo</title>
+    <style>
+            .center-text{
+                text-align: center;
+            }
+    </style>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+
+
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+
+        <script>
+            document.getElementById('Buttonhome').onclick = function()
+            {
+                window.location.href = "{{url_for('catalog_Ferrari')}}";
+            }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari Enzo</h1>
+            <div class="subtitle">The Name of the Legend · Millennium Hypercar</div>
+            <p class="tagline">Гиперкар, названный в честь самого основателя. Автомобиль, который объединил технологии Формулы-1 с роскошью и стал символом нового тысячелетия.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        
+        <h2>Идея создания: Наследие Энцо</h2>
+        <p>
+            В 2002 году Ferrari представила автомобиль, который получил имя самого Энцо Феррари. Это была огромная ответственность. 
+            Впервые в истории дорожных автомобилей Ferrari был использован полностью карбоновый монокок, созданный по технологиям Формулы-1. 
+            Дизайн кузова разрабатывал знаменитый Кен Окуяма из Pininfarina.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        
+        <p>
+            Enzo оснащался новым 6.0-литровым атмосферным двигателем V12 (Тип F140). 
+            Этот мотор выдавал ошеломляющие для того времени 660 лошадиных сил и работал в паре с роботизированной коробкой передач, переключение которой занимало всего 0.1 секунды.
+        </p>
+        <p>
+            Автомобиль также получил активную аэродинамику: заднее антикрыло и спойлеры могли менять угол атаки в зависимости от скорости, 
+            создавая колоссальную прижимную силу. Это позволило Enzo стать одним из самых быстрых автомобилей своего времени.
+        </p>
+
+        <h2>Запоминающийся момент: Победа на трассе</h2>
+        <p>
+            Хотя Enzo и был дорожным автомобилем, он доказал свою состоятельность на треке. 
+            В 2003 году на трассе в Фиорано он установил рекорд круга для серийных автомобилей, показав время 1:24.8. 
+            Это был шок для конкурентов, таких как Porsche Carrera GT и Mercedes SLR McLaren.
+        </p>
+
+        <h2>Наследие</h2>
+        
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari Enzo.png')}}" class="img-right" alt="Ferrari Enzo">
+        
+        <p>
+            Было выпущено ровно 400 экземпляров Enzo (399 для клиентов и 1 для Ватикана, который позже был продан на аукционе). 
+            Этот автомобиль стал поворотным моментом в истории Ferrari, задав вектор развития гиперкаров на десятилетия вперед. 
+            Сегодня Enzo — это не просто машина, это святыня для коллекционеров.
+        </p>
+
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_3') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_5') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

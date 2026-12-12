@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F8 Tributo</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F8 Tributo</h1>
+            <div class="subtitle">A Tribute to V8 · The Final Era</div>
+            <p class="tagline">Дань уважения самому легендарному двигателю V8 в истории Маранелло. Мощный, аэродинамичный и невероятно красивый суперкар.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Чествование легенды</h2>
+        <p>
+            Само название «Tributo» означает «Дань уважения». Этот автомобиль создавался как замена 488 GTB и как трибьют выдающемуся двигателю V8, 
+            который четыре раза подряд выигрывал титул «Лучший двигатель года». В дизайне задней части дизайнеры намекнули на легендарный F40.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            F8 оснащается 3.9-литровым твин-турбо V8 (Тип F154 CG) мощностью 720 лошадиных сил. 
+            Этот мотор был позаимствован у 488 Pista, но сделан еще более отзывчивым и эластичным.
+        </p>
+        <p>
+            В передней части кузова появился воздуховод S-Duct, который увеличивает прижимную силу на 10% по сравнению с 488 GTB. 
+            Автомобиль разгоняется до 100 км/ч за 2.9 секунды и способен проходить повороты с невероятной скоростью благодаря системе управления боковым скольжением (Side Slip Control 6.1).
+        </p>
+
+        <h2>Запоминающийся момент: Конец эпохи</h2>
+        <p>
+            F8 Tributo стал последним среднемоторным суперкаром Ferrari с чистым V8 без гибридной поддержки. 
+            После него в модели 296 GTB был внедрен гибридный V6. Поэтому F8 — это исторический рубеж, закрывающий целую эпоху чистого бензинового безумия.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari F8 Tributo.png')}}" class="img-right" alt="Ferrari F8 Tributo">
+        <p>
+            Автомобиль получил колоссальное признание критиков и клиентов за идеальный баланс между трековой мощью и комфортом. 
+            F8 Tributo навсегда останется в памяти как идеальный пример того, каким должен быть суперкар с двигателем V8 посередине.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_9') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_11') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

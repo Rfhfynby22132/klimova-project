@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 296 GTB</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 296 GTB</h1>
+            <div class="subtitle">Piccolo V12 · The Hybrid V6 Revolution</div>
+            <p class="tagline">Возвращение V6 в дорожные автомобили Ferrari спустя полвека. Гибридный суперкар, звучащий как настоящий V12.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Маленький V12</h2>
+        <p>
+            Возвращение шестицилиндрового двигателя под капот дорожной Ferrari произошло впервые со времен легендарного Dino 246. 
+            Инженеры создали совершенно новый силовой агрегат, который в Маранелло ласково называют «Piccolo V12» (Маленький V12) из-за его потрясающего звучания.
+        </p>
+
+        <h2>Сердце зверя: Гибридный V6</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V6">
+        <p>
+            В основе лежит 3.0-литровый твин-турбо V6 (Тип F163) с развалом блока цилиндров 120 градусов (как у V12). 
+            Вместе с электромотором, установленным между двигателем и коробкой передач, суммарная мощность составляет 830 лошадиных сил.
+        </p>
+        <p>
+            Автомобиль имеет очень короткую колесную базу, что делает его невероятно юрким. 
+            Он разгоняется до 100 км/ч за 2.9 секунды. Благодаря гибридной системе 296 GTB может проезжать до 25 км исключительно на электротяге, не производя ни звука.
+        </p>
+
+        <h2>Запоминающийся момент: Звук, бросающий вызов физике</h2>
+        <p>
+            Когда 296 GTB только представили, все ждали разочарования от звука V6. 
+            Однако благодаря системе выхлопа с резонаторами, расположенными над двигателем (создающими эффект «горячего V»), звук получился невероятно высоким и чистым. 
+            Многие эксперты назвали его лучшим звуком среди всех современных турбированных автомобилей.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 296 GTB.png')}}" class="img-right" alt="Ferrari 296 GTB">
+        <p>
+            296 GTB задает новые стандарты управляемости и технологий. 
+            Этот автомобиль доказывает, что переход на гибриды и уменьшение объема двигателя не означает потерю души. 
+            Это идеальный сплав современной электроники и итальянской страсти.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_11') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_13') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

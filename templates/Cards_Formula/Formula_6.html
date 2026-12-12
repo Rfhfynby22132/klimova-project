@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 312T4</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 312T4</h1>
+            <div class="subtitle">The Ground Effect Era · Scheckter's Crown</div>
+            <p class="tagline">Ответ Ferrari на революцию «граунд-эффекта». Болид, который принес последний титул чемпиона мира в XX веке.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Аэродинамическая революция</h2>
+        <p>
+            В конце 70-х годов Lotus перевернул Формулу-1, внедрив «граунд-эффект» (прижимную силу за счет профиля днища). 
+            Ferrari пришлось догонять. Инженеры взяли успешное шасси 312T и серьезно переработали его, создав узкие боковые понтоны, чтобы освободить место для огромных туннелей Вентури под днищем.
+        </p>
+
+        <h2>Сердце зверя: Двигатель Flat-12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine Flat-12">
+        <p>
+            Оппозитный 12-цилиндровый двигатель (Flat-12) идеально подходил для новой аэродинамики из-за своего низкого профиля и компактности. 
+            Он выдавал около 515 лошадиных сил. В сочетании с поперечной коробкой передач, это давало болиду потрясающую тягу и стабильность.
+        </p>
+        <p>
+            Шасси пришлось сделать шире, чтобы разместить боковые «юбки», которые присасывали машину к асфальту. Это сделало болид визуально более массивным и агрессивным.
+        </p>
+
+        <h2>Запоминающийся момент: Конец 21-летней засухи</h2>
+        <p>
+            В 1979 году южноафриканский пилот Джоди Шектер, управляя 312T4, стал чемпионом мира. 
+            Вторым пилотом был легендарный Жиль Вильнев, который выиграл несколько гонок, но из-за невезения уступил титул напарнику. 
+            Этот титул стал последним для Ferrari в XX веке — следующие 21 год команда не могла выиграть чемпионат.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 312T4.png')}}" class="img-right" alt="Ferrari 312T4">
+        <p>
+            312T4 стала финальной точкой в развитии великой серии 312T. 
+            Она доказала, что даже оппозитный мотор можно успешно интегрировать в новые аэродинамические концепции. 
+            Сегодня это один из самых знаковых автомобилей конца 70-х.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_5') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_7') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

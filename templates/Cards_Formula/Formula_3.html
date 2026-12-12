@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 156 Sharknose</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 156 Sharknose</h1>
+            <div class="subtitle">The Sharknose · Aero Revolution</div>
+            <p class="tagline">Самый узнаваемый болид начала 60-х. Автомобиль, который принес Ferrari титул и навсегда изменил представление об аэродинамике.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Переход на V6</h2>
+        <p>
+            В 1961 году FIA ввела новые правила, ограничив объем двигателей до 1.5 литра. 
+            Инженеры Ferrari под руководством Карло Кити создали совершенно новый болид. 
+            Главной особенностью дизайна стали два больших овальных воздухозаборника в передней части, за что машина получила прозвище «Акулья морда» (Sharknose).
+        </p>
+
+        <h2>Сердце зверя: Двигатель V6</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V6">
+        <p>
+            Впервые в истории Ferrari на болид устанавливался 1.5-литровый двигатель V6 (Тип 178). 
+            Он выдавал 190 лошадиных сил. Впоследствии этот мотор считался одним из самых надежных и мощных в пелотоне. 
+            «Акулья морда» была не просто красивой — она отлично охлаждала передние тормоза и направляла воздух к карбюраторам.
+        </p>
+        <p>
+            Болид получил независимую подвеску и дисковые тормоза, что дало ему колоссальное преимущество в управляемости.
+        </p>
+
+        <h2>Запоминающийся момент: Трагедия и Триумф</h2>
+        <p>
+            Сезон 1961 года был драматичным. Фил Хилл стал первым американцем, выигравшим чемпионат мира F1 на этом болиде. 
+            Однако радость омрачилась ужасной трагедией: его напарник Вольфганг фон Трипс разбился насмерть на Гран-при Италии в Монце. 
+            Несмотря на боль утраты, Ferrari завоевала Кубок конструкторов, доказав силу своей инженерии.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 156 Sharknose.png')}}" class="img-right" alt="Ferrari 156 Sharknose">
+        <p>
+            Ferrari 156 стала иконой стиля. Ее форма с воздухозаборниками вдохновляла дизайнеров десятилетиями. 
+            Это последний болид, выигравший чемпионат мира под управлением переднемоторной компоновки, прежде чем среднемоторная революция захватила Формулу-1.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_2') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_4') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

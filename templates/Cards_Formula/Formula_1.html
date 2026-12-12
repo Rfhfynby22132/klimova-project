@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 125 F1</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 125 F1</h1>
+            <div class="subtitle">The First Prancing Horse · Where it all began</div>
+            <p class="tagline">Первый в истории Ferrari, созданный специально для чемпионата мира Формулы-1. С него началась величайшая гоночная династия.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Рождение легенды</h2>
+        <p>
+            В 1948 году Энцо Феррари поручил инженеру Джоаккино Коломбо создать машину для нового гоночного класса Гран-при. 
+            Это был первый настоящий одноместный болид Ferrari (до этого были только спортивные машины с двумя сиденьями). 
+            Автомобиль получил название 125 из-за объема одного цилиндра (125 куб. см).
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            Под капотом стоял 1.5-литровый двигатель V12 с наддувом (Тип 125). 
+            Он выдавал около 230 лошадиных сил при 7000 об/мин, что по тем временам было колоссальной мощностью. 
+            Позже, из-за изменения регламента, на машину ставили 2.0-литровый или 4.5-литровый атмосферные моторы.
+        </p>
+        <p>
+            Шасси было трубчатым, а кузов выполнялся из алюминия вручную. 
+            Несмотря на то, что машина была быстрой, она страдала от недостаточной поворачиваемости и была довольно сложной в управлении для пилотов.
+        </p>
+
+        <h2>Запоминающийся момент: Дебют в Монце</h2>
+        <p>
+            Дебют 125 F1 состоялся на Гран-при Италии 1950 года в Монце. За руль сел легендарный Альберто Аскари. 
+            Машина показала себя достойно, но сошла с дистанции из-за проблем с двигателем. 
+            Тем не менее, это был исторический момент: мир впервые увидел болид Формулы-1 с эмблемой гарцующего жеребца.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 125 F1.png')}}" class="img-right" alt="Ferrari 125 F1">
+        <p>
+            Всего было выпущено несколько экземпляров 125 F1. 
+            Сегодня это один из самых редких и ценных автомобилей в мире, ведь именно с него началась эра Scuderia Ferrari в Формуле-1. 
+            Машина, которая заложила фундамент для более 1000 Гран-при.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="#" class="nav-btn disabled">◀ Назад</a>
+        <a href="{{ url_for('Formula_2') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

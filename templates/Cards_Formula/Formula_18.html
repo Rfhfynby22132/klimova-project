@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF70H</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari SF70H</h1>
+            <div class="subtitle">The Widebody Beauty · Vettel's Challenge</div>
+            <p class="tagline">Один из самых красивых болидов гибридной эры. Автомобиль, который навязал борьбу Mercedes в начале сезона 2017 года.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Новая эра аэродинамики</h2>
+        <p>
+            В 2017 году регламент изменился, разрешив более широкие шины и агрессивную аэродинамику. 
+            Ferrari SF70H (название означает Scuderia Ferrari, 70 лет, Hybrid) получила короткую колесную базу и огромные боковые понтоны. 
+            Инженеры сделали ставку на высокую прижимную силу, чтобы компенсировать мощность мотора Mercedes.
+        </p>
+
+        <h2>Сердце зверя: Гибридный V6 Turbo</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V6">
+        <p>
+            1.6-литровый турбированный V6 в сочетании с системой рекуперации энергии (ERS) выдавал около 1000 лошадиных сил. 
+            Инженерам Ferrari удалось создать очень эффективную гибридную систему, которая позволяла использовать электрическую мощность дольше, чем у конкурентов. 
+            Это был огромный шаг вперед по сравнению с предыдущими гибридами.
+        </p>
+        <p>
+            Шасси было выполнено из карбона с использованием передовых технологий, а подвеска была оптимизирована для работы с широкими шинами Pirelli.
+        </p>
+
+        <h2>Запоминающийся момент: Победа в Австралии</h2>
+        <p>
+            Сезон 2017 года начался с сенсации: Себастьян Феттель выиграл первую гонку в Австралии, обойдя Льюиса Хэмилтона. 
+            Ferrari доминировала в первых гонках, и казалось, что эра Mercedes подходит к концу. 
+            Феттель лидировал в чемпионате до середины сезона, но затем удача отвернулась от команды (авария на старте в Сингапуре и технические проблемы). 
+            Несмотря на это, SF70H осталась в памяти как машина, вернувшая Ferrari в борьбу за титул.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari SF70H.png')}}" class="img-right" alt="Ferrari SF70H">
+        <p>
+            Многие эксперты и фанаты считают SF70H самым красивым болидом современной эпохи. 
+            Ее чистые линии и агрессивный вид напоминали классические Ferrari 80-х и 90-х. 
+            Она доказала, что Ferrari может создавать машины, которые не только быстры, но и эстетически безупречны.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_17') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_19') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

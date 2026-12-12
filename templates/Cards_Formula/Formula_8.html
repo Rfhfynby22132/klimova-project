@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F1-87</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F1-87</h1>
+            <div class="subtitle">The Berger Era · Emotional Monza Victory</div>
+            <p class="tagline">Элегантный и быстрый болид конца 80-х. Автомобиль, который принес Ferrari незабываемую победу сразу после смерти Энцо Феррари.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Эволюция турбо</h2>
+        <p>
+            F1-87 стала логичным развитием успешной модели 126C. Инженеры сосредоточились на улучшении аэродинамики и снижении веса. 
+            Кузов стал более узким и гладким, а система впрыска топлива была усовершенствована для лучшего отклика на педаль газа.
+        </p>
+
+        <h2>Сердце зверя: Турбо V6</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine Turbo V6">
+        <p>
+            1.5-литровый турбомотор выдавал около 850 лошадиных сил в квалификационном режиме. 
+            Это был один из самых мощных двигателей того времени. Однако из-за огромной турбоямы пилоты должны были использовать особый стиль пилотажа, чтобы держать турбину раскрученной.
+        </p>
+        <p>
+            Шасси получило более совершенную подвеску и улучшенные тормоза, что позволило машине быть более предсказуемой в поворотах по сравнению с предшественниками.
+        </p>
+
+        <h2>Запоминающийся момент: Победа в честь Энцо</h2>
+        <p>
+            В 1988 году, через несколько дней после смерти основателя компании Энцо Феррари, Герхард Бергер и Микеле Альборето принесли команде победу на Гран-при Италии в Монце. 
+            Это была первая победа в сезоне, и она была посвящена памяти великого конструктора. 
+            Болиды Ferrari пересекли финишную черту бампер к бамперу, что вызвало бурю эмоций у тифози.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F1-87.png')}}" class="img-right" alt="Ferrari F1-87">
+        <p>
+            F1-87 стала последним болидом Ferrari, выигравшим гонку с турбированным двигателем. 
+            Со следующего года Формула-1 перешла на атмосферные моторы. 
+            Эта машина символизирует конец эпохи турбонаддува и переход к новым технологиям.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_7') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_9') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

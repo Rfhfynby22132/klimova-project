@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 126C2</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 126C2</h1>
+            <div class="subtitle">The Turbo Era · A Cursed Championship</div>
+            <p class="tagline">Первый турбированный болид Ferrari. Невероятно быстрый, но ставший свидетелем одной из самых трагичных страниц в истории команды.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: В погоне за турбинами</h2>
+        <p>
+            В начале 80-х годов Renault произвели революцию, внедрив турбонаддув. Ferrari ответила созданием 126C, но первая версия была неудачной. 
+            Инженер Харви Постлтуэйт полностью переработал шасси, создав 126C2 с более узким кузовом и улучшенной аэродинамикой. 
+            Это был настоящий зверь, с которым было тяжело справиться.
+        </p>
+
+        <h2>Сердце зверя: Турбо V6</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine Turbo V6">
+        <p>
+            Под капотом стоял 1.5-литровый двигатель V6 с двойным турбонаддувом. 
+            В квалификации он мог выдавать до 600-700 лошадиных сил, но страдал от «турбоямы» и был невероятно сложен в пилотаже. 
+            Требовалось мастерство, чтобы не потерять машину в повороте.
+        </p>
+        <p>
+            Шасси было выполнено из сотового алюминия и карбона — это было одно из первых применений карбона в Ferrari.
+        </p>
+
+        <h2>Запоминающийся момент: Трагедия в Зольдере</h2>
+        <p>
+            Сезон 1982 года был невероятно драматичным. Жиль Вильнев, один из самых талантливых пилотов, попал в страшную аварию в Бельгии во время квалификации и погиб. 
+            Его напарник Дидье Пирони попал в аварию в Германии, получив тяжелые травмы ног. 
+            Несмотря на эти трагедии, Ferrari смогла завоевать Кубок конструкторов, но цена была слишком высокой.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 126C2.png')}}" class="img-right" alt="Ferrari 126C2">
+        <p>
+            126C2 доказала, что Ferrari может доминировать в эпоху турбин. 
+            Этот болид остался в памяти не только как технический триумф, но и как напоминание о суровой опасности автоспорта. 
+            Его форма и агрессивный звук турбины стали иконой 80-х.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_6') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_8') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari California T</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari California T</h1>
+            <div class="subtitle">The Turbo Return · La Nuova Dolce Vita</div>
+            <p class="tagline">Автомобиль, который вернул турбины в дорожные Ferrari. Идеальный кабриолет для путешествий и наслаждения жизнью.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Возвращение турбонаддува</h2>
+        <p>
+            California T (T означает Turbo) дебютировала в 2014 году. Это была первая Ferrari с турбированным двигателем после легендарного F40 1987 года. 
+            Главная цель — снизить расход топлива и выбросы, при этом увеличив крутящий момент на низких оборотах, чтобы сделать машину более комфортной в городе.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8 Turbo</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Под капотом установлен 3.9-литровый V8 с двойным турбонаддувом (Тип F154) мощностью 560 лошадиных сил. 
+            Инженеры проделали колоссальную работу, чтобы мотор звучал как атмосферный: система выхлопа была настроена особым образом, а турбины имеют специальные датчики скорости.
+        </p>
+        <p>
+            Автомобиль оснащен жесткой складывающейся крышей, которая убирается за 14 секунд даже на ходу. 
+            Подвеска была переработана с использованием магнитореологических амортизаторов, что позволило сделать езду невероятно плавной без потери управляемости.
+        </p>
+
+        <h2>Запоминающийся момент: Бунт против турбин</h2>
+        <p>
+            Когда California T только вышла, пуристы Ferrari были в ярости от перехода на турбины. 
+            Однако реальность оказалась иной: благодаря огромному крутящему моменту (755 Нм), автомобиль стал невероятно быстрым и отзывчивым на любых передачах. 
+            Это был смелый шаг, который впоследствии задал тренд на турбированные моторы для всей индустрии.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari California T.png')}}" class="img-right" alt="Ferrari California T">
+        <p>
+            California T открыла новую эру двигателей V8 Turbo, которые затем перешли на 488 GTB, F8 Tributo и Portofino. 
+            Она доказала, что Ferrari может делать комфортные и практичные автомобили для каждого дня, не теряя при этом своей легендарной харизмы и динамики.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_18') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_20') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

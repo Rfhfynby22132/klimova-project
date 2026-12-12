@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Daytona SP3</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari Daytona SP3</h1>
+            <div class="subtitle">Icona Series · The Tribute to 1967</div>
+            <p class="tagline">Дань уважения легендарной победе Ferrari в гонке 24 часа Дайтоны 1967 года. Аэродинамика, доведенная до абсолютного совершенства.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Возвращение в 60-е</h2>
+        <p>
+            Daytona SP3 — это второй автомобиль в эксклюзивной серии Icona (после Monza). 
+            Дизайнеры вдохновлялись прототипами 330 P3/4, 330 P4 и 412 P, которые заняли первые три места в Дайтоне в 1967 году. 
+            Задача — создать машину с ретро-дизайном, но на самых современных технологиях.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            В отличие от современных флагманов, двигатель здесь установлен в центре (за сиденьями), как у гоночных прототипов. 
+            Это 6.5-литровый атмосферный V12 (F140 HC) мощностью 840 лошадиных сил — самый мощный V12 без гибридов в истории Ferrari.
+        </p>
+        <p>
+            Аэродинамика пассивная, но невероятно эффективная. 
+            Огромные воздухозаборники и сложная система каналов под кузовом позволяют генерировать колоссальную прижимную силу без использования активных крыльев. 
+            Разгон до 100 км/ч — 2.85 секунды.
+        </p>
+
+        <h2>Запоминающийся момент: Шасси из Формулы-1</h2>
+        <p>
+            Daytona SP3 стал первым дорожным автомобилем Ferrari с двигателем в центре, который получил шасси из цельного карбона, разработанное так же, как для машин Формулы-1. 
+            Это обеспечило невероятную жесткость кузова на кручение и феноменальную безопасность, сделав машину невероятно острой в управлении.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari Daytona SP3.png')}}" class="img-right" alt="Ferrari Daytona SP3">
+        <p>
+            Серия была выпущена тиражом всего в 599 экземпляров, и все они были распределены среди самых преданных клиентов Ferrari. 
+            Daytona SP3 признан одним из самых красивых автомобилей XXI века, идеально сочетающим в себе эстетику 1960-х и современный инженерный гений.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_13') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_15') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

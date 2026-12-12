@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 812 Superfast</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 812 Superfast</h1>
+            <div class="subtitle">The Powerful V12 · Front-Engine Marvel</div>
+            <p class="tagline">Самый мощный и быстрый серийный автомобиль в истории Ferrari с двигателем спереди. Дань уважения легендарному 365 GTB/4 Daytona.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Возвращение Суперфаста</h2>
+        <p>
+            Название «Superfast» — это отсылка к классической модели Ferrari 500 Superfast 1964 года. 
+            Инженерам было поручено создать идеальный Гранд-турер: автомобиль, способный с комфортом пересекать континенты, но при этом обладающий мощью гиперкара.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V12</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V12">
+        <p>
+            Под капотом бьется 6.5-литровый атмосферный V12 (Тип F140 GA). 
+            Он выдает 800 лошадиных сил и способен раскручиваться до 8900 об/мин. Это один из последних великих атмосферных моторов V12 в истории.
+        </p>
+        <p>
+            Чтобы справиться с такой мощью, 812 стала первой Ferrari, получившей электроусилитель руля (EPS). 
+            Это позволило внедрить систему «Виртуальной короткой базы» (Virtual Short Wheelbase 2.0), которая подруливает задними колесами для невероятной маневренности.
+        </p>
+
+        <h2>Запоминающийся момент: Преодоление 340 км/ч</h2>
+        <p>
+            Максимальная скорость 812 Superfast составляет 340 км/ч. 
+            Этот автомобиль стал символом уходящей эпохи больших атмосферных двигателей, доказав, что даже без турбин и гибридов можно создавать невероятные машины, дарящие чистый восторг от вождения.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 812 Superfast.png')}}" class="img-right" alt="Ferrari 812 Superfast">
+        <p>
+            812 Superfast — это лебединая песня переднеприводных V12 Ferrari. 
+            Она навсегда вписала свое имя в историю как один из самых сбалансированных и мощных автомобилей, когда-либо созданных в Маранелло.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_7') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_9') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

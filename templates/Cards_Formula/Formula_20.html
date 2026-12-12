@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF-24</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari SF-24</h1>
+            <div class="subtitle">The Comeback · A New Hope</div>
+            <p class="tagline">Современный болид, вернувший Ferrari на вершину. Автомобиль, который принес команде долгожданные победы и подарил веру в будущее.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Баланс и предсказуемость</h2>
+        <p>
+            После сложного сезона 2023 года (SF-23), где машина была быстрой в квалификациях, но «съедала» шины в гонках, инженеры Ferrari полностью пересмотрели концепцию. 
+            SF-24 (Stradale 2024) создавалась для того, чтобы быть более дружелюбной к шинам и предсказуемой для пилотов (Шарля Леклера и Карлоса Сайнса). 
+            Дизайн стал более плавным, а подвеска — более мягкой.
+        </p>
+
+        <h2>Сердце зверя: Гибридный V6 Turbo</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V6">
+        <p>
+            Силовая установка (Тип 067/6) была доработана для повышения надежности и эффективности. 
+            Вместе с новыми турбинами и улучшенной системой ERS, SF-24 выдавала около 1000 лошадиных сил. 
+            Главным улучшением стало то, как эта мощность передавалась на асфальт — благодаря новой коробке передач и дифференциалу.
+        </p>
+        <p>
+            Аэродинамика кузова претерпела значительные изменения: инженеры отказались от некоторых радикальных решений прошлого года в пользу более сбалансированного подхода, что позволило машине стабильно работать на любых типах трасс.
+        </p>
+
+        <h2>Запоминающийся момент: Победа Сайнса после операции</h2>
+        <p>
+            Всего через две недели после экстренной операции по удалению аппендикса, Карлос Сайнс вернулся за руль и выиграл Гран-при Австралии 2024 года. 
+            Это была невероятная демонстрация силы воли и мастерства. 
+            Позже, Шарль Леклер принес команде эмоциональную победу в Монако, прервав свою «серию неудач» на домашней трассе.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari SF_24.png')}}" class="img-right" alt="Ferrari SF-24">
+        <p>
+            SF-24 стала важным этапом в истории Ferrari. 
+            Она вернула команде регулярные победы и доказала, что инженеры Маранелло способны создавать конкурентоспособные машины в эпоху гибридов. 
+            Это последний болид эпохи Карлоса Сайнса в Ferrari и машина, которая подводит черту под целой эрой перед приходом Льюиса Хэмилтона.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_19') }}" class="nav-btn">◀ Назад</a>
+        <a href="#" class="nav-btn disabled">Следующая ▶</a>
+    </div>
+</body>
+</html>

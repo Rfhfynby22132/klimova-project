@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 500</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 500</h1>
+            <div class="subtitle">The Dominator · Ascari's Perfect Weapon</div>
+            <p class="tagline">Самый успешный болид начала 1950-х. Автомобиль, который принес Ferrari первые два чемпионских титула в Формуле-1.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Формула-2, ставшая Формулой-1</h2>
+        <p>
+            Ferrari 500 изначально создавался для чемпионата Формулы-2 в 1952 году. 
+            Однако из-за нехватки участников в Формуле-1, руководство FIA решило провести чемпионат мира 1952 и 1953 годов по регламенту Формулы-2. 
+            Это сыграло на руку Ferrari — их новый болид оказался вне конкуренции.
+        </p>
+
+        <h2>Сердце зверя: Двигатель 4-цилиндра</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine">
+        <p>
+            В отличие от предыдущих моделей с V12, 500-я модель оснащалась 2.0-литровым рядным 4-цилиндровым двигателем (Тип 500). 
+            Он был проще, легче и надежнее, выдавая 185 лошадиных сил. 
+            Благодаря малому весу и идеальной развесовке, машина стала невероятно послушной на извилистых трассах.
+        </p>
+        <p>
+            Шасси было модернизировано, а аэродинамика кузова стала более гладкой. 
+            Это позволило болиду доминировать на протяжении всего сезона.
+        </p>
+
+        <h2>Запоминающийся момент: Доминирование Аскари</h2>
+        <p>
+            За рулем Ferrari 500 блистал итальянский пилот Альберто Аскари. 
+            В сезоне 1952 года он выиграл 6 из 7 гонок, а в 1953 году — 5 из 8. 
+            Это было абсолютное доминирование, которое принесло Ferrari первые титулы чемпиона мира. 
+            На некоторых этапах машины Ferrari приезжали на финиш в полном составе (1-2-3), наглядно демонстрируя свое превосходство.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari 500.png')}}" class="img-right" alt="Ferrari 500">
+        <p>
+            Ferrari 500 считается одной из самых успешных машин в истории ранней Формулы-1. 
+            Он доказал, что простота и надежность могут быть важнее сложной инженерии. 
+            Этот болид навсегда вписал имя Альберто Аскари в историю автоспорта и укрепил статус Ferrari как непобедимой силы.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_1') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_3') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

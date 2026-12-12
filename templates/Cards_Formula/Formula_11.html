@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2000</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F2000</h1>
+            <div class="subtitle">The Schumacher Era Begins · End of the Drought</div>
+            <p class="tagline">Болид, который вернул Ferrari чемпионский титул спустя 21 год. Начало величайшей династии Михаэля Шумахера.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Приход Росса Брауна</h2>
+        <p>
+            В конце 90-х Ferrari переживала тяжелые времена. Для исправления ситуации были приглашены технический директор Росс Браун и главный дизайнер Рори Бирн. 
+            F2000 стала их первым совместным проектом. Автомобиль получил более узкий кузов, улучшенную аэродинамику и новейший двигатель.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V10</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V10">
+        <p>
+            3.0-литровый двигатель V10 (Тип 049) выдавал около 780 лошадиных сил. 
+            Он был легче и компактнее предыдущих V12, что позволило инженерам лучше распределить вес и улучшить аэродинамику задней части болида.
+        </p>
+        <p>
+            Шасси было выполнено из карбона и имело более жесткую конструкцию. 
+            Также была внедрена новая электронная система контроля тяги, которая помогала Шумахеру в медленных поворотах.
+        </p>
+
+        <h2>Запоминающийся момент: Слезы в Монце</h2>
+        <p>
+            В 2000 году Михаэль Шумахер выиграл Гран-при Италии в Монце. После финиша он не смог сдержать слез на подиуме. 
+            Весь мир понимал, что 21-летняя засуха Ferrari без чемпионского титула наконец-то подходит к концу. 
+            Через несколько гонок он официально стал чемпионом мира, положив начало пятилетнему доминированию.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F2000.png')}}" class="img-right" alt="Ferrari F2000">
+        <p>
+            F2000 стала переломным моментом в истории Ferrari. 
+            Она доказала, что команда способна доминировать в современной Формуле-1. 
+            Эта машина заложила фундамент для легендарной серии F2002 и F2004.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_10') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_12') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

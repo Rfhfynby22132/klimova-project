@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2002</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Formula1')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari F2002</h1>
+            <div class="subtitle">The Unstoppable Machine · Absolute Domination</div>
+            <p class="tagline">Один из самых доминирующих болидов в истории Формулы-1. Автомобиль, который выиграл почти всё, в чём участвовал.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Перфекционизм</h2>
+        <p>
+            После успеха F2000 и F2001, инженеры Ferrari во главе с Рори Бирном создали нечто невероятное. 
+            F2002 сочетала в себе гениальную аэродинамику, невероятно надежный двигатель и идеальную управляемость. 
+            Даже внешне она выглядела как хищник с заниженным носом и сложными аэродинамическими элементами.
+        </p>
+
+        <h2>Сердце зверя: Атмосферный V10</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V10">
+        <p>
+            Двигатель V10 (Тип 051) был верхом инженерной мысли того времени. 
+            Он был невероятно легким (менее 90 кг) и выдавал около 835 лошадиных сил при 17800 об/мин. 
+            В сочетании с уникальной коробкой передач, которая была настолько компактной, что позволяла сделать заднюю часть машины очень узкой, это давало колоссальное преимущество.
+        </p>
+        <p>
+            Шасси из карбона было невероятно жестким, а подвеска работала как единый механизм, позволяя Шумахеру атаковать бордюры без потери времени.
+        </p>
+
+        <h2>Запоминающийся момент: Титул в июле</h2>
+        <p>
+            В сезоне 2002 года Михаэль Шумахер и F2002 доминировали настолько сильно, что немец обеспечил себе чемпионский титул уже в июле, за 6 гонок до конца сезона. 
+            Он финишировал на подиуме в каждой гонке, в которой видел финишный флаг. 
+            Это был абсолютный триумф инженерии и пилотажа.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Formula1_cars/Ferrari F2002.png')}}" class="img-right" alt="Ferrari F2002">
+        <p>
+            F2002 часто называют «величайшим болидом всех времен». 
+            Она выиграла 15 из 17 гонок сезона. 
+            Многие эксперты считают, что именно эта машина была самой совершенной в эпоху V10, а ее дизайн стал эталоном для подражания.
+        </p>
+    </div>
+
+    <div class="article-nav">
+        <a href="{{ url_for('Formula_11') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Formula_13') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

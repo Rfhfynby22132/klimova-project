@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Roma</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari Roma</h1>
+            <div class="subtitle">La Nuova Dolce Vita · Timeless Elegance</div>
+            <p class="tagline">Воплощение сладкой жизни 1960-х в современном исполнении. Элегантный Гранд-турер, который приковывает взгляды своей утонченной красотой.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Возвращение к истокам</h2>
+        <p>
+            Вдохновением для Roma послужили элегантные купе 250 GT Lusso и 250 GT Berlinetta 1960-х годов. 
+            Дизайнеры отказались от агрессивных аэродинамических элементов в пользу чистых, плавных линий. 
+            Это автомобиль для тех, кто ценит стиль, а не только скорость.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Несмотря на элегантную внешность, под капотом скрывается 3.9-литровый твин-турбо V8 (Тип F154 BH) мощностью 620 лошадиных сил. 
+            Он агрегатируется с новейшей 8-ступенчатой коробкой передач с двойным сцеплением, которая переключает передачи практически мгновенно.
+        </p>
+        <p>
+            Автомобиль разгоняется до 100 км/ч за 3.4 секунды. 
+            Несмотря на то, что это самый «спокойный» по характеру суперкар Ferrari, он способен подарить массу удовольствия от вождения благодаря идеальной развесовке.
+        </p>
+
+        <h2>Запоминающийся момент: Полностью цифровой кокпит</h2>
+        <p>
+            Roma стала первой Ferrari, в которой аналоговые приборы были полностью заменены на цифровые экраны. 
+            Пассажир также получил собственный сенсорный дисплей, с которого можно управлять климат-контролем и музыкой. 
+            Это был огромный шаг вперед в эргономике и технологиях салона.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari Roma.png')}}" class="img-right" alt="Ferrari Roma">
+        <p>
+            Ferrari Roma мгновенно стала современной классикой. 
+            Автомобиль получил награду за лучший дизайн и доказал, что настоящая роскошь — это не обязательно огромные антикрылья, а безупречный вкус и гармония форм.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_8') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_10') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>

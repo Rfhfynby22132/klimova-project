@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari 488 Pista</title>
+    <style>
+            .center-text{ text-align: center; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,900&family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body class="body_home">
+    <div class="nav-buttonss">
+         <button id="Buttonhome" class="buttons_nazad">Назад</button>
+        <script>
+            document.getElementById('Buttonhome').onclick = function() { window.location.href = "{{url_for('catalog_Ferrari')}}"; }
+        </script>
+    </div>
+    
+     <div class="oglav_Ferrari">
+        <div class="home_oglac">
+            <h1>Ferrari 488 Pista</h1>
+            <div class="subtitle">Track-Bred · The Ultimate V8</div>
+            <p class="tagline">Мост между дорожным суперкаром и гоночным болидом. Автомобиль, вобравший в себя лучшее из чемпионата мира по гонкам на выносливость.</p>
+        </div>
+    </div>
+
+    <div class="article-content clearfix">
+        <h2>Идея создания: Наследие трека</h2>
+        <p>
+            Слово «Pista» в переводе с итальянского означает «Трасса». За основу взяли 488 GTB, но инженеры задались целью сделать его максимально похожим на гоночную версию 488 Challenge. 
+            Каждая деталь была переработана ради снижения веса и улучшения аэродинамики, чтобы клиенты могли чувствовать себя настоящими пилотами.
+        </p>
+
+        <h2>Сердце зверя: Двигатель V8</h2>
+        <img src="{{ url_for('static', filename='images/engine_cars/Colombo_V12.png')}}" class="img-left" alt="Engine V8">
+        <p>
+            Под капотом стоит 3.9-литровый двигатель V8 с двойным турбонаддувом, позаимствованный у модели 488 Challenge. 
+            Он выдает колоссальные 720 лошадиных сил, что делает его самым мощным V8 в истории Ferrari на тот момент.
+        </p>
+        <p>
+            Благодаря титановым шатунам и облегченному коленвалу мотор стал на 18 кг легче предшественника. 
+            Автомобиль разгоняется до 100 км/ч за 2.85 секунды. Огромный воздуховод в передней части (S-Duct) создает прижимную силу, как у настоящего болида.
+        </p>
+
+        <h2>Запоминающийся момент: Лучший двигатель года</h2>
+        <p>
+            В 2018 году двигатель 488 Pista получил престижную награду «Международный двигатель года» (International Engine of the Year) сразу в трех номинациях. 
+            Это был триумф инженерии, доказавший, что турбированные моторы могут звучать и работать не хуже атмосферных.
+        </p>
+
+        <h2>Наследие</h2>
+        <img src="{{ url_for('static', filename='images/Ferrari_cars/Ferrari 488 Pista.png')}}" class="img-right" alt="Ferrari 488 Pista">
+        <p>
+            Всего было выпущено около 3500 экземпляров. 488 Pista стала вершиной развития среднемоторных V8-автомобилей Ferrari перед приходом гибридов. 
+            Сегодня это один из самых востребованных трековых автомобилей для дорог общего пользования.
+        </p>
+    </div>
+
+        <div class="article-nav">
+        <a href="{{ url_for('Ferrari_6') }}" class="nav-btn">◀ Назад</a>
+        <a href="{{ url_for('Ferrari_8') }}" class="nav-btn">Следующая ▶</a>
+    </div>
+</body>
+</html>
